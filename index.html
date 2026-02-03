@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fractal Synth Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <h1>Fractal Synth Lab</h1>
+      <p>Real-time recursive visualizer with live sound modulation.</p>
+
+      <label>
+        Branch Depth
+        <input id="depth" type="range" min="4" max="11" value="8" />
+      </label>
+
+      <label>
+        Branch Split Angle
+        <input id="angle" type="range" min="12" max="55" value="28" />
+      </label>
+
+      <label>
+        Branch Count
+        <input id="branchCount" type="range" min="2" max="5" value="3" />
+      </label>
+
+      <label>
+        Color Mode
+        <select id="palette">
+          <option value="neon">Neon</option>
+          <option value="ember">Ember</option>
+          <option value="ice">Ice</option>
+        </select>
+      </label>
+
+      <div class="actions">
+        <button id="audioToggle">Start Audio</button>
+        <button id="burst">Pulse Burst</button>
+      </div>
+      <p class="hint">Move your cursor over the canvas to modulate pitch and filter.</p>
+    </section>
+
+    <section class="stage">
+      <canvas id="scene"></canvas>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
